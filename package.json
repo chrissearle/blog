@@ -27,7 +27,7 @@
     "@nuxt/content": "3.17.0",
     "@nuxt/eslint": "1.17.0",
     "@nuxt/image": "2.2.1",
-    "@nuxt/scripts": "1.4.0",
+    "@nuxt/scripts": "1.4.1",
     "@nuxt/ui": "4.13.3",
     "@nuxtjs/seo": "6.2.0",
     "@prometheus-io/client": "0.16.1",
