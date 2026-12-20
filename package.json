@@ -57,7 +57,7 @@
     "unist-util-visit": "5.2.0",
     "vue": "3.5.47",
     "vue-router": "5.7.2",
-    "vue-tsc": "3.4.2"
+    "vue-tsc": "3.4.3"
   },
   "lint-staged": {
     "*.{js,mjs,ts,vue}": "pnpm lint:fix",
